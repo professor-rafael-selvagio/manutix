@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --manutix-navy: #0f172a;
+  --manutix-action: #2563eb;
+  --manutix-amber: #d97706;
+  --manutix-canvas: #f8fafc;
+  --manutix-surface: #ffffff;
+  --manutix-border: #e2e8f0;
+}
+
+html,
+body {
+  background-color: var(--manutix-canvas);
+  color: var(--manutix-navy);
+  -webkit-tap-highlight-color: transparent;
+}
